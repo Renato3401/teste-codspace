@@ -1,0 +1,12 @@
+name: Meu primeiro GitHub Actions
+
+on:
+  push:
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Mostrar mensagem
+        run: echo "Ola! Minha primeira automacao funcionou!"
